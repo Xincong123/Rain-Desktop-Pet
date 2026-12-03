@@ -1,8 +1,10 @@
-# 一图桌宠（OnePic Desktop Pet）
+# Rain 桌面宠物
 
-上传一张角色图片，让 Agent 帮助生成、配置并优化一个可以在 Windows 桌面上跑动、休息、互动和自拍的桌面宠物。
+这是我从一张照片开始，经过多轮角色确认、动作修正和 macOS 适配制作出的私人桌面宠物项目。桌宠名为 **Rain**，可以在桌面上走动、休息、挥手、自拍和互动。
 
-当前 `v0.1.0` 是从已经可运行的 Python + PySide6 桌宠整理出的开源候选版本。仓库暂时保留一套演示角色动作，后续将继续完善“一张图到完整动作”的 Agent 自动执行流程。
+这个仓库保存可公开的程序、演示素材和完整制作记录。我的原始照片、自拍、确认角色图和私人动作素材只保存在本机，不会上传 GitHub。
+
+想了解这次制作中的每次选择和返工，可以先看：[我是怎样把一张照片做成 Rain 桌宠的](docs/Rain桌宠完整制作记录.md)。
 
 ## 当前功能
 
@@ -114,12 +116,9 @@ Agent 应先检查环境，再建立项目、处理原图、生成动作、检�
 - [GitHub 发布清单](docs/发布清单.md)
 - [Rain 桌宠完整制作记录](docs/Rain桌宠完整制作记录.md)
 
-## 当前公开状态
+## 来源与授权
 
-源码已发布到 [Taylor154/OnePic-Desktop-Pet](https://github.com/Taylor154/OnePic-Desktop-Pet)，GitHub Actions 测试已经通过。[v0.1.0 Release](https://github.com/Taylor154/OnePic-Desktop-Pet/releases/tag/v0.1.0) 已提供 Windows ZIP，并已完成公开下载、SHA-256 核对、解压和独立启动验证。
-
-## 授权
-
+- 本项目基于 OnePic Desktop Pet 的开源代码继续制作；
 - 程序代码和项目文档：MIT License；
 - `assets/` 中的公开演示美术素材：CC BY-NC 4.0；
 - `user_assets/`：不属于公开仓库内容，除非素材所有者另行明确授权。
