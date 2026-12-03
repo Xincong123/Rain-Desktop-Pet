@@ -118,8 +118,9 @@ Agent 应先检查环境，再建立项目、处理原图、生成动作、检�
 
 ## 来源与授权
 
-- 本项目基于 OnePic Desktop Pet 的开源代码继续制作；
-- 程序代码和项目文档：MIT License；
+本项目基于 [Taylor154/OnePic-Desktop-Pet](https://github.com/Taylor154/OnePic-Desktop-Pet) 继续开发。原项目提供了 Python + PySide6 桌宠的基础窗口、状态与动画结构；我在此基础上完成了 Rain 的角色确认流程、动作反复修正、macOS 适配、长期显示优化和个人制作记录。
+
+- 原项目及本项目的程序代码和项目文档：MIT License；
 - `assets/` 中的公开演示美术素材：CC BY-NC 4.0；
 - `user_assets/`：不属于公开仓库内容，除非素材所有者另行明确授权。
 

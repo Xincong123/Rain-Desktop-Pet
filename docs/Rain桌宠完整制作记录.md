@@ -203,4 +203,6 @@ GitHub 上只保留：
 
 ## 项目来源与授权
 
-本项目在 OnePic Desktop Pet 的 MIT 开源代码基础上继续制作。程序与文档沿用 MIT License；公开演示美术素材的授权范围见仓库中的 `ASSETS_LICENSE.md`。本人的照片和私人角色素材不包含在授权或 GitHub 内容中。
+本项目基于 [Taylor154/OnePic-Desktop-Pet](https://github.com/Taylor154/OnePic-Desktop-Pet) 继续开发。原项目提供了 Python + PySide6 桌宠的基础窗口、状态与动画结构；我在此基础上完成了 Rain 的角色确认、动作调整、macOS 适配、长期显示优化和整个制作过程的整理。
+
+程序与文档沿用 MIT License；公开演示美术素材的授权范围见仓库中的 `ASSETS_LICENSE.md`。本人的照片和私人角色素材不包含在授权或 GitHub 内容中。
